@@ -1,4 +1,4 @@
-# Example 1 - Common automatic screenshot setup
+## Example 1 - Common automatic screenshot setup
 
 ``` JSON
 {
@@ -24,7 +24,7 @@
 }
 ```
 
-# Example 2 - Common automatic screenshot setup, no flash effect
+## Example 2 - Common automatic screenshot setup, no flash effect
 
 > Set VisualEffects to false if you don't want the flash effect when a screenshot is taken.
 
