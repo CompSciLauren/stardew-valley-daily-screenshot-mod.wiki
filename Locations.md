@@ -50,7 +50,6 @@ The following is a full list of all possible individual locations that I am awar
 * CommunityCenter
 * JojaMart
 * Greenhouse
-* SkullCave
 * Backwoods
 * Tunnel
 * Trailer_Big
