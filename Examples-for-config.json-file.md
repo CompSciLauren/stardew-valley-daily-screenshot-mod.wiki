@@ -1,1 +1,23 @@
-Here are more examples!
+# Example 1 - Common automatic screenshot setup
+
+{
+  "AuditoryEffects": true,
+  "VisualEffects": true,
+  "ScreenshotNotifications": true,
+  "SnapshotRules": [
+    {
+      "Name": "Unnamed Rule 1",
+      "ZoomLevel": 0.25,
+      "Directory": "Default",
+      "FileName": "Default",
+      "Trigger": {
+        "Days": "Daily",
+        "Weather": "Any",
+        "Location": "Farm",
+        "Key": "None",
+        "StartTime": 600,
+        "EndTime": 2600
+      }
+    }
+  ]
+}
