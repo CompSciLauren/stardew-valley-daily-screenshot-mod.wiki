@@ -1,5 +1,6 @@
 # Example 1 - Common automatic screenshot setup
 
+``` JSON
 {
   "AuditoryEffects": true,
   "VisualEffects": true,
@@ -21,3 +22,4 @@
     }
   ]
 }
+```
