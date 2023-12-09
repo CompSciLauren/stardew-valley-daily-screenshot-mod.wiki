@@ -1,3 +1,3 @@
 Welcome to the DailyScreenshot wiki!
 
-This is very new so there won't be much here yet. For now, just working on adding some config.json file examples and some frequently asked questions. See "Pages" listed on the sidebar to the right.
+This is a very new wiki so there isn't much here at the moment. Check out the sidebar on the right side for the Wiki pages.
